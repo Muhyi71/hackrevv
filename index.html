@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Real-time bus tracking with accurate ETAs, congestion alerts, and multilingual support for Tier-2 cities" />
+    <meta name="keywords" content="bus tracking, real-time ETA, public transport, smart city, GPS tracking" />
+    <meta name="author" content="Next Stop Team" />
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Next Stop - Real-Time Bus Tracking" />
+    <meta property="og:description" content="Track your bus in real-time with accurate ETAs and congestion alerts" />
+    <meta property="og:image" content="/icons/icon-512x512.png" />
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Next Stop - Real-Time Bus Tracking" />
+    <meta name="twitter:description" content="Track your bus in real-time with accurate ETAs and congestion alerts" />
+    
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#3b82f6" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Next Stop" />
+    
+    <!-- Apple Touch Icons -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/icon-192x192.png" />
+    <link rel="apple-touch-icon" sizes="152x152" href="/icons/icon-152x152.png" />
+    <link rel="apple-touch-icon" sizes="144x144" href="/icons/icon-144x144.png" />
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json" />
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/icon-72x72.png" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    
+    <!-- Preconnect to critical origins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="https://tile.openstreetmap.org" />
+    
+    <title>Next Stop - Real-Time Bus Tracking & ETA System</title>
+    
+    <!-- Install Prompt Banner (hidden by default) -->
+    <style>
+      #install-banner {
+        display: none;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 1rem;
+        z-index: 9999;
+        box-shadow: 0 -2px 10px rgba(0,0,0,0.2);
+      }
+      #install-banner-content {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        flex-wrap: wrap;
+      }
+      #install-banner button {
+        background: white;
+        color: #667eea;
+        border: none;
+        padding: 0.75rem 1.5rem;
+        border-radius: 8px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: transform 0.2s;
+      }
+      #install-banner button:hover {
+        transform: scale(1.05);
+      }
+      .banner-close {
+        background: transparent !important;
+        color: white !important;
+        padding: 0.5rem !important;
+        font-size: 1.2rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    
+    <!-- PWA Install Banner -->
+    <div id="install-banner">
+      <div id="install-banner-content">
+        <div>
+          <strong>🚌 Install Next Stop</strong>
+          <p style="margin: 0.25rem 0 0 0; font-size: 0.9rem; opacity: 0.9;">
+            Get instant access and offline support!
+          </p>
+        </div>
+        <div style="display: flex; gap: 0.5rem;">
+          <button id="install-button">Install App</button>
+          <button class="banner-close" id="close-install-banner">✕</button>
+        </div>
+      </div>
+    </div>
+    
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
